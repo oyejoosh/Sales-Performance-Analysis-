@@ -1,2 +1,2 @@
 # Sales-Performance-Analysis
-Bike Sales Dashboard Analysis - Excel
+Sales Dashboard Analysis - Excel
